@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Better global reset */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Inter, sans-serif;
+  background: linear-gradient(to bottom right, #f5f3ff, #eef2ff, #ffffff);
+  min-height: 100vh;
+  color: #111827;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 999px;
+}
+
+/* Optional: better text wrapping globally */
+p, h1, h2, h3, h4, h5, h6 {
+  word-break: break-word;
+}
+
+/* Better image responsiveness (if used anywhere) */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
